@@ -1,0 +1,21 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: strix-ruby
+  title: Strix Ruby
+  description: "Gema cliente en Ruby para la API de integración de Strix. Gestiona tokens OAuth con renovación automática y consulta de cosas, ubicaciones y resúmenes de recorridos."
+  labels:
+    tech-sed.com/tier: "3"
+    tech-sed.com/business-type: support
+  annotations:
+    github.com/project-slug: tech-sed/strix_ruby
+    backstage.io/source-location: url:https://github.com/tech-sed/strix_ruby/tree/main/
+  tags:
+    - ruby
+    - gem
+    - strix
+    - api-client
+spec:
+  type: library
+  owner: group:default/development
+  lifecycle: production
