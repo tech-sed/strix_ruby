@@ -1,0 +1,25 @@
+# Solo PRs de seguridad. Las actualizaciones de versión están apagadas
+# (open-pull-requests-limit: 0): Dependabot abre un PR solo cuando una alerta
+# tiene versión corregida, con todos los arreglos del ecosistema en un PR.
+# Requiere "Dependabot alerts" y "Dependabot security updates" activados en
+# Settings → Code security; este archivo no los enciende.
+version: 2
+updates:
+  - package-ecosystem: bundler
+    directory: "/"
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 0
+    groups:
+      security:
+        applies-to: security-updates
+        patterns: ["*"]
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 0
+    groups:
+      security:
+        applies-to: security-updates
+        patterns: ["*"]
